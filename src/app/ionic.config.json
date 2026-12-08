@@ -1,0 +1,36 @@
+{
+  "name": "reto-ionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "id": "com.reto.app",
+  "appId": "com.reto.app",
+  "projectName": "RetoApp",
+  "packages": {
+    "@ionic/angular": {
+      "version": "8.0.0",
+      "main": "bundles/@ionic/angular/fesm2022/ionic-angular.mjs",
+      "trees": {
+        "shallow": [
+          "ion-*"
+        ]
+      }
+    }
+  },
+  "hooks": {},
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP"
+    },
+    "StatusBar": {
+      "color": "#ffffff",
+      "style": "DARK"
+    }
+  },
+  "cordova": {}
+}
