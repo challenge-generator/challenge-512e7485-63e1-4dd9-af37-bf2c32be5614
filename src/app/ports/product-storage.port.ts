@@ -1,3 +1,5 @@
+import { Product } from '../models/product.model';
+
 /**
  * Puerto de salida que define el contrato para el almacenamiento de productos.
  * Este puerto abstrae la implementación concreta del almacenamiento (local, remoto, etc.)

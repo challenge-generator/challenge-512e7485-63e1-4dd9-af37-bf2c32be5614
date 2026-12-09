@@ -1,15 +1,16 @@
 // TODO(reto): archivo stubbeado; implementa los cuerpos.
-import { Injectable, Inject, INJECTION_TOKENS } from '@angular/core';
+import { Injectable, Inject } from '@angular/core';
 import { Product } from '../models/product.model';
 import { PhysicalProduct } from '../models/physical-product.model';
 import { ProductStoragePort } from '../ports/product-storage.port';
+import { PRODUCT_STORAGE } from '../ports/product-storage.token';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ProductRepository {
   constructor(
-    @Inject('ProductStoragePort') private storage: ProductStoragePort
+    @Inject(PRODUCT_STORAGE) private storage: ProductStoragePort
   ) {}
 
   async save(product: Product): Promise<boolean> {
